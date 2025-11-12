@@ -1,4 +1,4 @@
-
+<!--
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13773159.svg)](https://doi.org/10.5281/zenodo.13773159)
 
 
@@ -114,6 +114,7 @@ Activities are intended to **increase the technical skills** and **critical thin
 
 
 
+-->
 
 
 
